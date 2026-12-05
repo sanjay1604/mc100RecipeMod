@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:smelting",
+  "category": "misc",
+  "ingredient": { "item": "minecraft:water_bucket" },
+  "result": "hundredrecipes:boiling_water_bucket",
+  "experience": 0.0,
+  "cookingtime": 200
+}

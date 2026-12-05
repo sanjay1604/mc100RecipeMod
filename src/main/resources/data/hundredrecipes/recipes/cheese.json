@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    { "item": "minecraft:milk_bucket" },
+    { "item": "hundredrecipes:animal_rennet" }
+  ],
+  "result": { "item": "hundredrecipes:cheese", "count": 1 }
+}
