@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "food",
+  "pattern": [
+    "C",
+    "C",
+    "S"
+  ],
+  "key": {
+    "C": { "item": "minecraft:cooked_chicken" },
+    "S": { "item": "minecraft:stick" }
+  },
+  "result": { "item": "hundredrecipes:chicken_kebab", "count": 1 }
+}

@@ -1,0 +1,16 @@
+{
+  "type": "hundredrecipes:exact_grid",
+  "category": "misc",
+  "pattern": [
+    "SM ",
+    " K ",
+    " B "
+  ],
+  "key": {
+    "S": { "item": "minecraft:sugar" },
+    "M": { "item": "hundredrecipes:matcha" },
+    "K": { "item": "minecraft:milk_bucket" },
+    "B": { "item": "minecraft:glass_bottle" }
+  },
+  "result": { "item": "hundredrecipes:matcha_latte", "count": 1 }
+}
